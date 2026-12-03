@@ -319,7 +319,7 @@ nav {
   .INFP {
     height: auto;
     border-radius: 20px;
-    width: 100%;
+    width: 95%;
     min-width: 0;
     height: auto;
     margin: 0;
@@ -384,7 +384,7 @@ nav {
   .Explanation {
     height: auto;
     border-radius: 20px;
-    width: 100%;
+    width: 95%;
     min-width: 0;
     height: auto;
     margin: 0;
@@ -444,7 +444,7 @@ nav {
     font-size: clamp(1.5rem, 2vw, 1.75rem);
   }
   .Rose {
-    width: 100%;
+    width: 95%;
     min-width: 0;
     height: auto;
     margin: 0;
@@ -479,7 +479,7 @@ nav {
     }
   }
   .Olivia {
-    width: 100%;
+    width: 95%;
     min-width: 0;
     height: auto;
     margin: 0;
@@ -514,7 +514,7 @@ nav {
   }
 
   .Conan {
-    width: 100%;
+    width: 95%;
     min-width: 0;
     height: auto;
     margin: 0;

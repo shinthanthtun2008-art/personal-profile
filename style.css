@@ -1,0 +1,962 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-timeline: 1s;
+  width: 100%;
+}
+body {
+  background-color: #0c0a14;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+
+}
+.Start {
+  font-family: "Space Grotesk";
+  color: #ff8ec7;
+  display: flex;
+  padding: 5px 10px;
+  border-radius: 30px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 1rem;  
+  width: fit-content;
+  max-width: 90%;
+  margin-left: clamp(1rem, 4vw, 2.9rem);
+}
+.Short-notes {
+  font-family: "Agrave pro";
+  background-image: linear-gradient(
+    to left bottom,
+    #c4a6ff,
+    #bca1f1,
+    #b49be2,
+    #ac96d4,
+    #a491c6,
+    #a997c6,
+    #ae9ec6,
+    #b3a4c6,
+    #c6b8d4,
+    #d9cce2,
+    #ebe1f0,
+    #fdf7ff);
+  width: fit-content;
+  max-width: 95%;
+  margin-left: clamp(1rem, 4vw, 2.9rem);
+  color: #302044;
+  display: flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 30px;
+  border: 3px solid #211b35;
+  gap: 1rem;
+  justify-content: space-between;
+}
+nav {
+  border-radius: 2rem;
+  border: 2px solid #211b35;
+  width: 100%;
+  max-width: 100%;
+  padding: 1rem clamp(1rem, 4vw, 3rem);
+  flex-wrap: wrap;
+  align-items: center;
+  display: flex;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.Left-container {
+  display: flex;
+  align-items: center; 
+  flex-shrink: 0;
+  li {
+    font-family: "Agrave pro";
+    background-image: linear-gradient(
+      to left bottom,
+      #c4a6ff,
+      #bca1f1,
+      #b49be2,
+      #ac96d4,
+      #a491c6,
+      #a997c6,
+      #ae9ec6,
+      #b3a4c6,
+      #c6b8d4,
+      #d9cce2,
+      #ebe1f0,
+      #fdf7ff
+    );
+    color: #302044;
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 30px;
+    gap: 1rem;
+  }
+}
+.Right-container {
+  flex: 1;
+  min-width: 0;
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: flex-end;
+    align-items: center;
+    gap: clamp(1rem, 2.5vw, 3rem);
+    li {
+      font-family: "Playfair Display";
+      display: flex;
+      padding: 0;
+      margin: 0;
+      a {
+        text-decoration: none;
+        color: #c4a6ff;
+        display: block;
+        padding: 0.7rem 0.3rem;
+        white-space: nowrap;
+      }
+    }
+  }
+}
+.ME-container {
+  background-color: #0c0a14;
+  display: flex;
+  width: 95%;
+  max-width: 1400px;
+  height: auto;
+  margin: 2rem auto;
+  padding: 1rem;
+  align-items: center;
+  gap: 2rem;
+  .img-container {
+    width: 35%;
+    background-color: #0c0a14;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    img {
+      max-width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #211b35;
+      width: clamp(180px, 28vw, 400px);
+      aspect-ratio: 1 / 1;
+    }
+  }
+  .About-container {
+    background-image: linear-gradient(
+      to left bottom,
+      #684d74,
+      #5f446b,
+      #563c62,
+      #4d3359,
+      #442b50,
+      #4f365a,
+      #5b4164,
+      #664c6e,
+      #8a7090,
+      #b096b4,
+      #d7bed9,
+      #ffe8ff
+    );
+    flex: 1;
+    min-width: 0;
+    border-radius: 20px;
+    padding: 30px;
+    border: 3px solid #211b35;
+    h2 {
+      color: #fff6ff;
+      font-family: "PLus Jakarta Sans";
+      font-size: clamp(2rem, 5vw, 4rem);
+    }
+    p {
+      color: #fff6ff;
+      margin-top: 1rem;
+      font-family: "Space Grotesk";
+      font-size: clamp(1rem, 1.5vw, 1.5rem);
+    }
+    span {
+      display: block;
+      margin-top: 1rem;
+      font-family: "Space Grotesk";
+      color: white;
+    }
+  }
+}
+.Zodiac {
+  background-color: #0c0a14;
+  gap: 1.5rem;
+  width: 95%;
+  max-width: 1400px;
+  height: auto;
+  margin:  auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  .sign-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 24px;
+
+    .signs {
+      margin-top: 1rem;
+      margin-left: 1rem;
+      color: white;
+    }
+    span {
+      display: flex;
+      align-items: center;
+    }
+  }
+  h4 {
+    margin-left: 1rem;
+    margin-top: 1rem;
+    font-family: "PLus Jakarta Sans";
+  }
+  p {
+    margin-top: 1rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    font-family: "Space Grotesk";
+    color: #0c0a14;
+    font-size: clamp(0.9rem, 1.2vw, 1.2rem);
+  }
+
+  .leo {
+    width: 100%;
+    min-width: 0;
+    min-height: 300px;
+    height: auto;
+    padding: 1rem;
+    margin: auto;
+    background-image: linear-gradient(
+      to left bottom,
+      #e5bc83,
+      #daac7b,
+      #ce9c73,
+      #c18d6b,
+      #b47f64,
+      #b5826b,
+      #b68672,
+      #b78979,
+      #c69f91,
+      #d5b5a9,
+      #e4cbc2,
+      #f3e2dc
+    );
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    margin: 1rem;
+  }
+  .aries {
+    width: 100%;
+    min-width: 0;
+    min-height: 300px;
+    height: auto;
+    margin: auto;
+    padding: 1rem;
+    background-image: linear-gradient(
+      to left bottom,
+      #b97870,
+      #b57570,
+      #b0716f,
+      #ac6e6f,
+      #a76b6e,
+      #ac7377,
+      #b07c7f,
+      #b58488,
+      #c39a9d,
+      #d1b1b3,
+      #dfc8c9,
+      #eddfe0
+    );
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    margin: 1rem;
+  }
+  .sagittarius {
+    width: 100%;
+    min-width: 0;
+    min-height: 300px;
+    height: auto;
+    margin: auto;
+    padding: 1rem;
+    background-image: linear-gradient(
+      to left bottom,
+      #e9a0b5,
+      #e29cb4,
+      #da98b3,
+      #d395b2,
+      #cb91b1,
+      #cb97b6,
+      #cc9ebb,
+      #cca4c0,
+      #d5b5cd,
+      #dec6d9,
+      #e7d7e5,
+      #f1e8f0
+    );
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    margin: 1rem;
+  }
+}
+.MBTI {
+    width: 95%;
+    max-width: 1400px;
+    height: auto;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1.5rem;
+    display: grid;
+    background-color: #0c0a14;
+    margin: auto;
+  .INFP {
+    height: auto;
+    border-radius: 20px;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    padding: 1rem;
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    background-image: linear-gradient(
+      to left bottom,
+      #73855b,
+      #687d5a,
+      #5f7558,
+      #576c56,
+      #506453,
+      #5a6c5d,
+      #647366,
+      #6e7b70,
+      #8c968b,
+      #aab2a7,
+      #c9cec4,
+      #e9ece3
+    );
+    border-radius: 20px;
+    justify-content: space-between;
+     padding: 1.5rem;
+    img {
+
+      width: min(100%, 250px);
+      height: auto;
+      margin: 0;
+      width: 250px;
+      aspect-ratio: 1/1;
+      border-radius: 30px;
+      border: 3px solid #211b35;
+      
+    }
+    h8 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      margin-left: 0;
+      display: flex;
+      width: 250px;
+      aspect-ratio: 1/1;
+      border-radius: 30px;
+      margin-left: 1rem;
+      margin-top: 1rem;
+      
+    }
+    h8 {
+      font-size: 50px;
+      display: flex;
+      margin-left: 1rem;
+      margin-top: 1rem;
+      color: #3a4b40;
+      font-family: "PLus Jakarta Sans";
+    }
+    span {
+      display: block;
+      margin: 1rem 0;
+      font-size: clamp(1rem, 1.5vw, 1.5rem);
+      font-family: "Agrave pro";
+    }
+  }
+  .Explanation {
+    height: auto;
+    border-radius: 20px;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    padding: 1rem;
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    background-image: linear-gradient(
+      to left bottom,
+      #4e8561,
+      #44775a,
+      #3b6953,
+      #335b4b,
+      #2d4d42,
+      #38544a,
+      #435c53,
+      #4e635b,
+      #6e8379,
+      #90a499,
+      #b3c6ba,
+      #d7eadc
+    );
+      
+    p {
+      margin: 1rem;
+      font-family: "Space Grotesk";
+      color: white;
+      font-size: clamp(0.9rem, 1.3vw, 1.25rem);
+    }
+    span {
+      display: block;
+      margin-top: 1rem;
+      font-family: "Space Grotesk";
+      color: black;
+      margin: 1rem;
+    }
+  }
+}
+.favourite {
+  width: 95%;
+  max-width: 1400px;
+  height: auto;
+  margin: 1rem auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  background-color: #0c0a14;
+  p {
+    font-family: "Space Grotesk";
+    color: black;
+    font-size: clamp(0.9rem, 1.3vw, 1.25rem);
+    margin-left: 0;
+  }
+  span {
+    display: block;
+    font-family: "Space Grotesk";
+    color: white;
+    font-size: clamp(1.5rem, 2vw, 1.75rem);
+  }
+  .Rose {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    padding: 1rem;
+
+    background-image: linear-gradient(
+      to right top,
+      #76583d,
+      #8f6e4c,
+      #a7855b,
+      #c09e6a,
+      #d8b77a
+    );
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    img {
+      width: 100%;
+      max-width: 350px;
+      aspect-ratio: 1 / 1;
+      height: auto;
+      margin: 1rem auto;
+      display: block;
+      border-radius: 30px;
+      border: 2px solid black;
+    }
+    h10 {
+      font-size: 50px;
+      display: flex;
+      margin-left: 1rem;
+      margin-top: 1rem;
+      font-family: "PLus Jakarta Sans";
+    }
+  }
+  .Olivia {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    padding: 1rem;
+    background-image: linear-gradient(
+      to right top,
+      #49345f,
+      #5b4277,
+      #6d5190,
+      #8061aa,
+      #9371c5
+    );
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    img {
+      width: 100%;
+      max-width: 350px;
+      aspect-ratio: 1 / 1;
+      height: auto;
+      margin: 1rem auto;
+      display: block;
+      border-radius: 30px;
+      border: 2px solid black;
+    }
+    h10 {
+      font-size: 50px;
+      display: flex;
+      margin-left: 1rem;
+      margin-top: 1rem;
+      font-family: "PLus Jakarta Sans";
+    }
+  }
+
+  .Conan {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    padding: 1rem;
+    background-image: linear-gradient(
+      to right top,
+      #172b42,
+      #233e58,
+      #2e536e,
+      #3a6984,
+      #477f9a
+    );
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    img {
+      width: 100%;
+      max-width: 350px;
+      aspect-ratio: 1 / 1;
+      height: auto;
+      margin: 1rem auto;
+      display: block;
+      border-radius: 30px;
+      border: 2px solid black;
+    }
+    h10 {
+      font-size: 50px;
+      display: flex;
+      margin-left: 1rem;
+      margin-top: 1rem;
+      font-family: "PLus Jakarta Sans";
+    }
+  }
+}
+.interests {
+  width: 95%;
+  max-width: 1400px;
+  height: auto;
+  margin: 1rem auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  background-color: #0c0a14;
+  gap: 1rem;
+  .interest-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem;
+    h12 {
+      font-size: 30px;
+      color: white;
+      font-family: "PLus Jakarta Sans";
+    }
+    span {
+      color: white;
+    }
+  }
+  .interest1 {
+    width: 95%;
+    min-width: 0;
+    min-height: 300px;
+    height: auto;
+    margin: auto;
+    padding: 1rem;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background-image: url("photos/book.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 3px solid #211b35;
+    border-radius: 20px;
+
+    p {
+      color: white;
+      margin: 1rem;
+      font-family: "Space Grotesk";
+      font-size: 25px;
+      font-size: clamp(1rem, 1.5vw, 1.5rem);
+}
+    }
+  }
+
+.interest1::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  background-image: url("photos/book.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: blur(1px);
+  z-index: -1;
+}
+
+.interest2 {
+  width: 95%;
+  min-width: 0;
+  min-height: 300px;
+  height: auto;
+  margin: auto;
+  padding: 1rem;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-image: url("photos/music.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 3px solid #211b35;
+  border-radius: 20px;
+  p {
+    color: white;
+    margin: 1rem;
+    font-family: "Space Grotesk";
+    font-size: clamp(1rem, 1.5vw, 1.5rem);
+}
+  }
+
+.interest2::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  background-image: url("photos/music.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: blur(1px);
+  z-index: -1;
+}
+
+.interest3 {
+
+  width: 95%;
+  min-width: 0;
+  min-height: 300px;
+  height: auto;
+  margin: auto;
+  padding: 1rem;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-image: url("photos/cook.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 3px solid #211b35;
+  border-radius: 20px;
+
+  p {
+    color: white;
+    margin: 1rem;
+    font-family: "Space Grotesk";
+    font-size: clamp(1rem, 1.5vw, 1.5rem);
+
+  }
+}
+
+.interest3::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  background-image: url("photos/cook.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: blur(1px);
+  z-index: -1;
+}
+
+.interests0 {
+   width: 95%;
+    max-width: 1400px;
+    height: auto;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1rem;
+    display: grid;
+    background-color: #0c0a14;
+  .interest-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem;
+    h12 {
+      font-size: 30px;
+      color: white;
+      font-family: "PLus Jakarta Sans";
+    }
+    span {
+      color: white;
+    }
+  }
+}
+  .interest4 {
+    width: 95%;
+    min-width: 0;
+    min-height: 300px;
+    height: auto;
+    padding: 1rem;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-image: url("photos/game\ \(2\).jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 2rem;
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    p {
+      color: white;
+      font-size: clamp(1rem, 1.5vw, 1.5rem);
+      font-family: "Space Grotesk";
+    }
+  }
+  .interest4::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    background-image: url("photos/game\ \(2\).jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(1px);
+    z-index: -1;
+  }
+  .interest5 {
+    width: 95%;
+    min-width: 0;
+    min-height: 300px;
+    height: auto;
+    padding: 1rem;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-image: url("photos/anime\ \(3\).jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 2rem;
+    border: 3px solid #211b35;
+    border-radius: 20px;
+    p {
+      color: white;
+      font-size: clamp(1rem, 1.5vw, 1.5rem);
+      font-family: "Space Grotesk";
+    }
+  }
+  .interest5::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    background-image: url("photos/anime\ \(3\).jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(1px);
+    z-index: -1;
+  }
+
+.music-player {
+  width: 90%;
+  max-width: 1300px;
+  margin:  auto;
+  padding: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem auto;
+  background: #211b35;
+  border: 3px solid #7773b8;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+
+  .song-label {
+    font-size: 10px;
+    color: #b9a8e8;
+    letter-spacing: 1px;
+  }
+
+  h3 {
+    margin:auto;
+    font-family: "Playfair Display", serif;
+  }
+
+  p {
+    color: #aaa;
+    font-size: 13px;
+  }
+}
+.footer {
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 25px 30px;
+  border: 1px solid #211b35;
+  border-radius: 20px;
+  color: #c4a6ff;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-family: "Space Grotesk";
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 25px;
+  font-family: "Space Grotesk";
+}
+@media (max-width: 767px) {
+
+    nav {
+        flex-direction: column;
+        border-radius: 1rem;
+        padding: 1rem;
+    }
+
+    .Right-container,
+    .Right-container ul {
+        width: 100%;
+    }
+
+    .Right-container ul {
+        justify-content: center;
+    }
+
+    .Right-container ul li {
+        padding: 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    .ME-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ME-container .img-container {
+        width: 100%;
+    }
+
+    .ME-container .img-container img {
+        width: min(75vw, 300px);
+    }
+
+    .ME-container .About-container {
+        width: 100%;
+    }
+
+    .Zodiac {
+        grid-template-columns: 1fr;
+    }
+
+    .MBTI {
+        grid-template-columns: 1fr;
+    }
+
+    .favourite {
+        grid-template-columns: 1fr;
+    }
+
+    .interests {
+        grid-template-columns: 1fr;
+    }
+
+    .interests0 {
+        grid-template-columns: 1fr;
+    }
+
+    .MBTI .INFP {
+        text-align: center;
+    }
+
+    .MBTI .INFP img {
+        margin: 1rem auto;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+    }
+
+}
+@media (max-width: 480px) {
+
+    nav {
+        padding: 0.8rem;
+    }
+
+    .Right-container ul {
+        gap: 0.2rem;
+    }
+
+    .Right-container ul li {
+        padding: 0.4rem;
+        font-size: 0.75rem;
+    }
+
+    .Short-notes {
+        font-size: 0.85rem;
+    }
+
+    .ME-container .About-container {
+        padding: 1rem;
+    }
+
+    .Zodiac .leo,
+    .Zodiac .aries,
+    .Zodiac .sagittarius {
+        min-height: auto;
+    }
+
+    .MBTI .INFP h8 {
+        font-size: 2rem;
+    }
+
+    .favourite h10 {
+        font-size: 1.7rem;
+    }
+
+    .interests .interest1,
+    .interests .interest2,
+    .interests .interest3,
+    .interests0 .interest4,
+    .interests0 .interest5 {
+        min-height: 250px;
+    }
+
+    .music-player {
+        padding: 1rem;
+    }
+
+    .music-player audio {
+        width: 100%;
+    }
+
+}
+
